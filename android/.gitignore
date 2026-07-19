@@ -1,0 +1,17 @@
+# Gradle cache
+/.gradle
+
+# Local machine specific
+/local.properties
+
+# Build artifacts
+/captures/
+.cxx/
+
+# Flutter generated
+GeneratedPluginRegistrant.java
+
+# Signing keys (NEVER commit)
+key.properties
+**/*.keystore
+**/*.jks
